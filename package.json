@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://github.com/Aava16/project9.git",
+  "homepage": "https://github.com/Aava16/projet9.git",
   "scripts": {
   "dev": "vite",
   "build": "vite build",
