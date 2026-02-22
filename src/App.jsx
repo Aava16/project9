@@ -1,6 +1,7 @@
 import React from 'react'
 import MarkList from './MarkList'
 import AddMarks from './AddMarks'
+import MarksProvider from './MarksContext'
 
 export default function App() {
   return (
